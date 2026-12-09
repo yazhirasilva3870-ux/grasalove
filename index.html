@@ -1,34 +1,34 @@
+```html
 <!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>xX_MySpace_Confesion_Gaminick_Xx</title>
+  <title>xX_Carta_Para_Gaminick_Xx</title>
   <!-- Tailwind CSS -->
-  <audio id="bg-audio" src="YTDown.com_YouTube_Media_r-3NvDp28U4_Hopelessly-Devoted-To-You-From-Grease_008_128k (1).mp3" autoplay loop preload="auto"></audio>
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- Font Awesome Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <!-- Google Fonts for Retro/Emo feel -->
+  <!-- Google Fonts for Retro 2000s Goth/Emo Aesthetic -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 
   <style>
-    /* Custom retro cursors & theme stylings */
+    /* Deep black & dark purple polka-dot retro background */
     body {
-      background-color: #0d020d;
+      background-color: #09010b;
       background-image: 
-        radial-gradient(#3a0038 15%, transparent 16%),
-        radial-gradient(#1a001a 15%, transparent 16%);
-      background-size: 20px 20px;
-      background-position: 0 0, 10px 10px;
-      color: #e0d0e0;
+        radial-gradient(#2d0030 15%, transparent 16%),
+        radial-gradient(#16001a 15%, transparent 16%);
+      background-size: 24px 24px;
+      background-position: 0 0, 12px 12px;
+      color: #ebdceb;
       font-family: 'Courier Prime', monospace, sans-serif;
       cursor: crosshair;
+      overflow-x: hidden;
     }
 
-    /* Old school typography */
     .retro-font {
       font-family: 'Press Start 2P', cursive;
     }
@@ -37,632 +37,227 @@
       font-family: 'VT323', monospace;
     }
 
-    /* Glows & Goth accents */
-    .glow-text {
-      text-shadow: 0 0 5px #ff0055, 0 0 10px #ff0055, 0 0 20px #8800ff;
+    /* Neon Pink & Purple Glows */
+    .glow-title {
+      text-shadow: 0 0 6px #ff0066, 0 0 14px #ff0066, 0 0 24px #9900ff;
     }
 
-    .glow-box {
-      box-shadow: 0 0 10px rgba(255, 0, 85, 0.4), inset 0 0 5px rgba(136, 0, 255, 0.3);
+    .letter-card {
+      background: linear-gradient(180deg, rgba(20, 4, 26, 0.95) 0%, rgba(10, 2, 14, 0.98) 100%);
+      border: 2px solid #b30059;
+      box-shadow: 
+        0 0 25px rgba(255, 0, 102, 0.35),
+        0 0 50px rgba(136, 0, 255, 0.2),
+        inset 0 0 15px rgba(255, 0, 102, 0.15);
     }
 
-    .myspace-table {
-      border: 2px solid #880055;
-      background-color: rgba(15, 5, 20, 0.92);
+    .card-top-bar {
+      background: linear-gradient(90deg, #3b0028 0%, #220033 50%, #3b0028 100%);
+      border-bottom: 2px solid #ff0066;
     }
 
-    .myspace-header-bg {
-      background: linear-gradient(180deg, #400030 0%, #1a0018 100%);
-      border-bottom: 2px solid #ff0055;
+    /* Minimal Retro Audio Pill */
+    .audio-pill {
+      background: linear-gradient(180deg, #4d0033 0%, #1f0014 100%);
+      border: 1px outset #ff3399;
+      box-shadow: 0 0 8px rgba(255, 0, 102, 0.4);
+      transition: all 0.15s ease;
     }
 
-    .btn-retro {
-      background: linear-gradient(180deg, #660044 0%, #2a001d 100%);
-      border: 2px outset #ff33aa;
-      color: #ffffff;
-      text-shadow: 1px 1px 2px #000;
-      transition: all 0.1s ease;
-    }
-
-    .btn-retro:hover {
-      background: linear-gradient(180deg, #990066 0%, #440033 100%);
+    .audio-pill:hover {
+      background: linear-gradient(180deg, #7a0052 0%, #330022 100%);
       border-style: inset;
-      cursor: pointer;
     }
 
-    .btn-papu {
-      background: linear-gradient(180deg, #0088aa 0%, #002244 100%);
-      border: 2px outset #00ccff;
-      color: #fff;
-    }
-
-    .btn-papu:hover {
-      background: linear-gradient(180deg, #00bbee 0%, #004477 100%);
-    }
-
-    /* Custom Scrollbar */
-    ::-webkit-scrollbar {
-      width: 10px;
-    }
-    ::-webkit-scrollbar-track {
-      background: #110011;
-    }
-    ::-webkit-scrollbar-thumb {
-      background: #880044;
-      border: 1px solid #ff0077;
-    }
-
-    /* Floating particles animation */
+    /* Floating subtle particles */
     @keyframes floatUp {
       0% {
-        transform: translateY(0) scale(0.8) rotate(0deg);
-        opacity: 1;
+        transform: translateY(0) scale(0.85) rotate(0deg);
+        opacity: 0.85;
       }
       100% {
-        transform: translateY(-600px) scale(1.3) rotate(360deg);
+        transform: translateY(-85vh) scale(1.2) rotate(360deg);
         opacity: 0;
       }
     }
 
-    .floating-item {
-      position: absolute;
+    .floating-particle {
+      position: fixed;
       pointer-events: none;
-      animation: floatUp 4s linear forwards;
+      animation: floatUp 6s linear forwards;
+      z-index: 10;
     }
 
-    /* Glitter animation emulation */
-    @keyframes glitter {
-      0% { opacity: 0.3; }
-      50% { opacity: 1; }
-      100% { opacity: 0.3; }
+    /* Custom Retro Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
     }
-    .glitter-text {
-      animation: glitter 1.5s infinite;
+    ::-webkit-scrollbar-track {
+      background: #09010b;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #7a0047;
+      border: 1px solid #ff0077;
     }
   </style>
 </head>
-<body class="min-h-screen p-2 md:p-4 text-xs md:text-sm">
+<body class="min-h-screen flex flex-col items-center justify-center p-4 sm:p-6 md:p-10 relative">
 
-  <!-- Floating Container for particles -->
-  <div id="particle-container" class="fixed inset-0 pointer-events-none z-50 overflow-hidden"></div>
+  <!-- Native HTML5 Audio hardcoded to paput/musica.m4a -->
+  <audio id="bg-audio" src="paput/musica.m4a" autoplay loop preload="auto"></audio>
 
-  <!-- Top Myspace Retro Navigation Header -->
-  <header class="max-w-5xl mx-auto myspace-header-bg p-2 mb-3 border border-pink-900 rounded-t-sm shadow-lg">
-    <div class="flex flex-col md:flex-row justify-between items-center gap-2">
-      <!-- Logo -->
+  <!-- Container for subtle floating goth/grasoso particles -->
+  <div id="particles-layer" class="fixed inset-0 pointer-events-none overflow-hidden z-0"></div>
+
+  <!-- Centered Digital Letter Card -->
+  <main class="w-full max-w-2xl letter-card rounded-lg overflow-hidden relative z-20 my-auto">
+    
+    <!-- Retro Window Header Bar with Minimal Play/Pause Pill -->
+    <div class="card-top-bar px-4 py-3 flex flex-wrap items-center justify-between gap-2">
       <div class="flex items-center gap-2">
-        <span class="retro-font text-lg text-pink-500 glow-text tracking-wider">MySpace.com</span>
-        <span class="vt-font text-xl text-purple-400">| [xX_Goth_Romance_v2.0_Xx]</span>
-      </div>
-      <!-- Search & Nav -->
-      <div class="flex items-center gap-3 text-xs">
-        <span class="text-gray-400">Buscar en Myspace:</span>
-        <input type="text" value="Gaminick mi papu <3" class="bg-black text-pink-400 border border-pink-700 px-2 py-0.5 rounded w-36 md:w-48 text-xs focus:outline-none" readonly>
-        <button class="btn-retro px-2 py-0.5 text-xs font-bold">Buscar</button>
-      </div>
-    </div>
-
-    <!-- Navigation Bar -->
-    <nav class="mt-2 pt-1 border-t border-pink-950 flex flex-wrap justify-around text-pink-300 font-bold text-xs uppercase tracking-wide">
-      <a href="#" class="hover:text-white hover:underline">Inicio</a> |
-      <a href="#" class="hover:text-white hover:underline">Navegar</a> |
-      <a href="#" class="hover:text-white hover:underline">Buscar</a> |
-      <a href="#" class="hover:text-white hover:underline">Favoritos</a> |
-      <a href="#" class="hover:text-white hover:underline">Grupos</a> |
-      <a href="#" class="hover:text-white hover:underline">Música</a> |
-      <a href="#" class="hover:text-white hover:underline">La Grasa :v</a>
-    </nav>
-  </header>
-
-  <!-- Marquee Banner Header -->
-  <div class="max-w-5xl mx-auto bg-black border border-pink-600 p-1 mb-4 text-center overflow-hidden">
-    <div class="marquee whitespace-nowrap text-pink-400 font-bold vt-font text-lg tracking-widest animate-pulse">
-      🖤 BIENVENIDO AL PERFIL SECRETO :v 🖤 GAMINICK EL PAPU DEFINITIVO DE PERÚ 🖤 SIN CURSILERÍAS NI TONTERÍAS 🖤
-    </div>
-  </div>
-
-  <!-- Main Myspace Layout Grid -->
-  <main class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-4">
-
-    <!-- LEFT COLUMN: Profile Info & Contact Box -->
-    <section class="md:col-span-5 space-y-4">
-      
-      <!-- Profile Header & Avatar Card -->
-      <div class="myspace-table p-3 glow-box rounded">
-        <h1 class="text-base font-bold text-pink-400 mb-1 flex justify-between items-center">
-          <span>xX_Goth_Queen_Xx</span>
-          <span class="bg-green-600 text-black px-1.5 py-0.5 text-xs rounded font-sans font-bold animate-pulse">Online Now!</span>
-        </h1>
-
-        <!-- Avatar Image -->
-        <div class="relative my-2 border-2 border-pink-600 p-1 bg-black text-center">
-          <img src="mamut.jpg" alt="Cheems Emo Myspace Avatar" class="w-full h-auto object-cover max-h-72 mx-auto border border-pink-900" id="main-avatar" onerror="this.src='https://placehold.co/400x400/100010/ff0077?text=Cheems+Emo'">
-          <div class="absolute bottom-2 right-2 bg-black/80 px-2 py-1 text-xs border border-pink-500 text-pink-300">
-            "En mi emo arc :v"
-          </div>
-        </div>
-
-        <!-- Personal Info -->
-        <div class="space-y-1 text-xs text-purple-200 mt-2">
-          <p><span class="text-pink-400 font-bold">Estado:</span> <span class="text-yellow-300 font-bold">Modo papu activado :v</span></p>
-          <p><span class="text-pink-400 font-bold">Ubicación:</span> Colombia ✈️ Perú 🇵🇪 causa</p>
-          <p><span class="text-pink-400 font-bold">Ánimo:</span> <span class="italic text-pink-300">Emo Grasoso / Chill 🖤</span></p>
-          <p><span class="text-pink-400 font-bold">Última actualización:</span> Hoy a la hora del momo</p>
-        </div>
-      </div>
-
-      <!-- Contacting Box (Classic Myspace Table) -->
-      <div class="myspace-table p-3 border-pink-700">
-        <h2 class="bg-gradient-to-r from-pink-900 to-purple-950 p-1 font-bold text-pink-200 border-b border-pink-600 mb-2 text-center uppercase tracking-wider">
-          Acciones Papu 
-        </h2>
-        <div class="grid grid-cols-2 gap-2 text-xs">
-          <button onclick="triggerConfessionModal()" class="btn-retro py-2 flex items-center justify-center gap-1">
-            <i class="fa-solid font-bold fa-envelope text-pink-400"></i> Ver Papu mensaje
-          </button>
-          <button onclick="triggerConfessionModal()" class="btn-retro py-2 flex items-center justify-center gap-1">
-            <i class="fa-solid fa-user-plus text-pink-400"></i> Enviar Momo
-          </button>
-          <button onclick="triggerConfessionModal()" class="btn-retro py-2 flex items-center justify-center gap-1">
-            <i class="fa-solid fa-heart text-pink-400"></i> +1000 Graspuntos
-          </button>
-          <button onclick="playMusicToggle()" class="btn-papu py-2 flex items-center justify-center gap-1 font-bold">
-            <i class="fa-solid fa-music text-cyan-300"></i> <span id="music-btn-text">Pausar ⏸</span>
-          </button>
-        </div>
-      </div>
-
-      <!-- MP3 Player Widget (2000s Retro Player with Embedded Song) -->
-      <div class="myspace-table p-3 border-purple-800 bg-black">
-      <!-- MP3 Player Widget (2000s Retro Player with Local Audio File Loader) -->
-      <div class="myspace-table p-3 border-purple-800 bg-black">
-        <div class="flex items-center justify-between border-b border-purple-700 pb-1 mb-2">
-          <span class="vt-font text-lg text-pink-400 font-bold"><i class="fa-solid fa-compact-disc animate-spin text-pink-500"></i> Winamp MP3 Player</span>
-          <span class="text-[10px] text-gray-400">v2.4 - Stereo</span>
-        </div>
-        
-        <!-- Track title screen -->
-        <div class="bg-green-950 text-green-400 font-mono p-2 text-xs border border-green-700 mb-2 rounded flex justify-between items-center">
-          <marquee scrollamount="3" class="w-full" id="track-display-title">
-            ♫ Sonando: "Hopelessly Devoted To You - Rolita Emo Grasosa :v" ♫
-          </marquee>
-        </div>
-
-        <!-- Hidden Audio Element & Local File Selector -->
-        <audio id="bg-audio" loop></audio>
-        
-        <div class="mb-3 bg-purple-950/60 p-2 border border-pink-900 rounded text-center">
-          <label for="audio-file-input" class="btn-retro px-3 py-1 text-xs cursor-pointer inline-block font-bold text-yellow-300">
-            <i class="fa-solid fa-file-audio"></i> Cargar tu Audio Local MP3/M4A
-          </label>
-          <input type="file" id="audio-file-input" accept="audio/*" class="hidden" onchange="loadLocalAudio(event)">
-          <p class="text-[10px] text-pink-300 mt-1 italic" id="file-name-notice">Selecciona el tema que descargaste para escucharlo aquí 🎶</p>
-        </div>
-
-        <!-- Visualizer Bar simulation -->
-        <div class="flex items-end justify-between h-8 bg-purple-950/40 p-1 border border-purple-900 mb-3 gap-0.5" id="equalizer-bars">
-          <div class="w-full bg-pink-500 h-[40%] animate-pulse"></div>
-          <div class="w-full bg-purple-500 h-[80%] animate-pulse"></div>
-          <div class="w-full bg-pink-600 h-[60%] animate-pulse"></div>
-          <div class="w-full bg-red-500 h-[90%] animate-pulse"></div>
-          <div class="w-full bg-pink-400 h-[30%] animate-pulse"></div>
-          <div class="w-full bg-purple-400 h-[75%] animate-pulse"></div>
-          <div class="w-full bg-pink-500 h-[50%] animate-pulse"></div>
-        </div>
-
-        <!-- Controls -->
-        <div class="flex justify-center items-center gap-2">
-          <button onclick="playRetroSound()" class="btn-retro px-3 py-1 text-xs">⏮ PREV</button>
-          <button onclick="playMusicToggle()" class="btn-retro px-4 py-1 text-xs font-bold text-pink-300" id="main-play-btn">▶ PLAY</button>
-          <button onclick="playRetroSound()" class="btn-retro px-3 py-1 text-xs">NEXT ⏭</button>
-        </div>
-      </div>
-
-      <!-- Details & Interests -->
-      <div class="myspace-table p-3 text-xs space-y-2">
-        <h2 class="font-bold text-pink-400 border-b border-pink-800 pb-1 uppercase">Intereses</h2>
-        <p><b class="text-purple-300">General:</b> Tomar matcha, leer literatura feminista, dibujar y hablar con papu gayminick.</p>
-        <p><b class="text-purple-300">Música:</b> Ariana Grande, Taylor Swift, My Chemical Romance, Cumbias Grasosas, Rolitas Sad.</p>
-        <p><b class="text-purple-300">Películas:</b> 10 Things I Hate About You, Anne con E, videos pendejos de YouTube.</p>
-        <p><b class="text-purple-300">Heroe:</b> Gaminick (El Papu de Perú 🇵🇪).</p>
-      </div>
-
-    </section>
-
-    <!-- RIGHT COLUMN: About Me, Top Friends, Blog Confession -->
-    <section class="md:col-span-7 space-y-4">
-      
-      <!-- Banner GIF Image Card -->
-      <div class="myspace-table p-2 border-pink-600 text-center">
-        <img src="10things.gif" alt="10 Things I Hate About You Movie Scene" class="w-full h-48 md:h-56 object-cover border border-pink-700" onerror="this.src='https://placehold.co/600x300/200020/ff0077?text=10+Things+I+Hate+About+You'">
-        <p class="text-xs text-pink-300 italic mt-1 font-serif">
-          ":v 🖤"
-        </p>
-      </div>
-
-      <!-- About Me Box -->
-      <div class="myspace-table p-4 space-y-3">
-        <h2 class="text-base font-bold text-pink-400 border-b-2 border-pink-600 pb-1 uppercase tracking-wider flex items-center justify-between">
-          <span>Sobre Mí (xX_Confesion_Sin_Cursilerias_Xx)</span>
-          <span class="text-xs text-purple-400 font-normal">#GaminickPapu</span>
-        </h2>
-        
-        <div class="space-y-2 leading-relaxed text-gray-200">
-          <p>
-            A ver <span class="text-pink-400 font-bold text-base">Gaminick</span>, directo al grano sin tanto rodeo ni cursilerías raras... :v 🖤
-          </p>
-          <p class="bg-purple-950/70 p-2 border-l-4 border-pink-500 italic">
-            "Hablando en serio, me caes súper bien, me haces reír un montón con todas tus pendejadas de la grasa y pues quería decirte que me haces sentir super hiper mega feliz y contenta y especial, sé que es imposible predecir algo más allá de una amistad y con tanta lejanía. Pero para mí es algo inevitable"
-          </p>
-          <p>
-            Armé este sitio en plan Myspace emo/gótico porque me pareció un vacilón. Mira las fotos y dime qué opinas.
-          </p>
-        </div>
-
-        <!-- Call to Action Banner -->
-        <div class="bg-gradient-to-r from-pink-900 via-purple-900 to-red-950 p-4 rounded border-2 border-pink-500 text-center shadow-lg my-3">
-          <h3 class="text-lg font-bold text-yellow-300 glitter-text mb-1">
-            📦 ÁLBUM DE MEMES Y CARTA DESBLOQUEADOS 📦
-          </h3>
-          <p class="text-xs text-pink-200 mb-3">
-            Toca el botón para ver los momos, los GIFs y responder como buen papu.
-          </p>
-          <button onclick="triggerConfessionModal()" class="btn-retro px-6 py-3 text-sm font-bold text-yellow-300 rounded shadow-md transform hover:scale-105 transition-all">
-            🔒 ABRIR ÁLBUM DE MEMES / RECUERDOS SHITPOST :v
-          </button>
-        </div>
-      </div>
-
-      <!-- Top 8 Friends Section -->
-      <div class="myspace-table p-4">
-        <h2 class="text-base font-bold text-pink-400 border-b-2 border-pink-600 pb-1 mb-3 uppercase tracking-wider flex justify-between">
-          <span>Mis Top 8 Amigos (Top Friends)</span>
-          <span class="text-xs text-pink-300 font-normal">Gaminick tiene el #1 🏆</span>
-        </h2>
-
-        <!-- Grid of Friends -->
-        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
-          
-          <!-- Friend #1: Gaminick -->
-          <div class="bg-gradient-to-b from-pink-950 to-purple-950 p-2 border-2 border-yellow-400 rounded glow-box">
-            <p class="font-bold text-yellow-300 text-xs truncate">#1 Gaminick 👑</p>
-            <div class="my-1 overflow-hidden border border-pink-500">
-              <img src="papu.jpg" alt="Gaminick Cheems Emo" class="w-full h-24 object-cover transform hover:scale-110 transition" onerror="this.src='https://placehold.co/200x200/300020/ffcc00?text=Gaminick+%231'">
-            </div>
-            <span class="text-[10px] text-pink-300 font-bold">Papu de Perú 🇵🇪</span>
-          </div>
-
-          <!-- Friend #2: Cheems Emo -->
-          <div class="bg-black p-2 border border-pink-800 rounded">
-            <p class="font-bold text-pink-400 text-xs truncate">#2 Cheems Emo</p>
-            <div class="my-1 border border-purple-900">
-              <img src="mamut.jpg" alt="Cheems Emo 2" class="w-full h-24 object-cover" onerror="this.src='https://placehold.co/200x200/100010/ff0077?text=Cheems'">
-            </div>
-            <span class="text-[10px] text-gray-400">:v Sad Momo</span>
-          </div>
-
-          <!-- Friend #3: Anne & Gilbert -->
-          <div class="bg-black p-2 border border-pink-800 rounded">
-            <p class="font-bold text-pink-400 text-xs truncate">#3 Chill Scene</p>
-            <div class="my-1 border border-purple-900">
-              <img src="Anne.gif" alt="Anne with an E" class="w-full h-24 object-cover" onerror="this.src='https://placehold.co/200x200/100010/ff0077?text=Anne'">
-            </div>
-            <span class="text-[10px] text-gray-400">Vibes Tranquis</span>
-          </div>
-
-          <!-- Friend #4: Cuties Seal -->
-          <div class="bg-black p-2 border border-pink-800 rounded">
-            <p class="font-bold text-pink-400 text-xs truncate">#4 Gatetes ._.</p>
-            <div class="my-1 border border-purple-900">
-              <img src="gatetes.jpg" alt="Cute Seals Meme" class="w-full h-24 object-cover" onerror="this.src='https://placehold.co/200x200/100010/ff0077?text=Gatetes'">
-            </div>
-            <span class="text-[10px] text-gray-400">Gorrito Pro</span>
-          </div>
-
-        </div>
-      </div>
-
-      <!-- Retro Comment Section -->
-      <div class="myspace-table p-4 space-y-3">
-        <h2 class="text-base font-bold text-pink-400 border-b border-pink-700 pb-1 uppercase">
-          Comentarios en el Muro (1)
-        </h2>
-
-        <div class="bg-black/60 p-3 border border-pink-900 rounded space-y-2">
-          <div class="flex items-start gap-3">
-            <img src="paput/papu.jpg" alt="Gaminick Avatar" class="w-12 h-12 border border-pink-500 object-cover" onerror="this.src='https://placehold.co/100x100/300020/ffcc00?text=Papu'">
-            <div class="flex-1 text-xs">
-              <div class="flex justify-between items-center">
-                <span class="font-bold text-yellow-300">Gaminick (Desde Perú 🇵🇪)</span>
-                <span class="text-[10px] text-gray-500">Hace unos minutos</span>
-              </div>
-              <p class="text-pink-200 mt-1 italic">
-                "Aea papu, a ver qué momos pusiste en la confesión :v"
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-    </section>
-  </main>
-
-  <!-- Footer Myspace copyright -->
-  <footer class="max-w-5xl mx-auto my-6 text-center text-xs text-gray-500 border-t border-pink-950 pt-4">
-    <p>© 2006-2026 MySpace.com. Todos los derechos reservados a la Grasa :v</p>
-    <p class="text-[10px] text-pink-700 mt-1">Hecho con amor emo gótico exclusivamente para Gaminick 🖤</p>
-  </footer>
-
-
-  <!-- ========================================== -->
-  <!-- MODAL: CONFESSION LETTER & MEME ALBUM      -->
-  <!-- ========================================== -->
-  <div id="confession-modal" class="fixed inset-0 bg-black/90 z-50 flex items-center justify-center p-3 hidden overflow-y-auto">
-    <div class="myspace-table max-w-3xl w-full p-4 md:p-6 border-2 border-pink-500 glow-box relative my-8 max-h-[90vh] overflow-y-auto">
-      
-      <!-- Close Button -->
-      <button onclick="closeConfessionModal()" class="absolute top-2 right-2 text-pink-400 hover:text-white font-bold text-xl px-2 py-0.5 border border-pink-700 bg-black">
-        ✕
-      </button>
-
-      <!-- Modal Header -->
-      <div class="text-center border-b-2 border-pink-600 pb-3 mb-4">
-        <span class="vt-font text-2xl text-yellow-300 font-bold tracking-widest block">
-          🖤 MENSAJE SIN TANTO FLOREO :v 🖤
+        <span class="w-2.5 h-2.5 rounded-full bg-pink-500 inline-block animate-pulse"></span>
+        <span class="vt-font text-lg sm:text-xl text-pink-300 tracking-wider">
+          xX_Nota_Sin_Drama.txt_Xx
         </span>
-        <span class="text-xs text-pink-400 font-mono">Para: Gaminick | De: Alguien que te bancas mucho</span>
       </div>
 
-      <!-- Letter Text Body -->
-      <div class="space-y-3 text-xs md:text-sm text-gray-200 leading-relaxed bg-black/80 p-4 border border-pink-900 rounded mb-6">
-        <p class="text-pink-300 font-bold text-base">
+      <!-- Minimal Retro Play/Pause Pill -->
+      <button 
+        id="audio-toggle-btn" 
+        onclick="toggleAudio()" 
+        class="audio-pill px-3 py-1 rounded-full text-xs font-bold text-pink-200 flex items-center gap-1.5 cursor-pointer"
+        title="Pausar o reproducir música">
+        <i id="audio-icon" class="fa-solid fa-volume-high text-pink-400"></i>
+        <span id="audio-label" class="vt-font text-sm tracking-wide">SONANDO ♫</span>
+      </button>
+    </div>
+
+    <!-- Letter Content Body -->
+    <article class="p-6 sm:p-8 md:p-10 space-y-5 text-sm sm:text-base leading-relaxed text-gray-200">
+      
+      <!-- Decorative Retro Header -->
+      <div class="border-b border-pink-900/80 pb-4 mb-2 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
+        <h1 class="retro-font text-xs sm:text-sm text-pink-400 glow-title tracking-wide">
+          PARA: GAMINICK
+        </h1>
+        <span class="vt-font text-base text-purple-400">
+          [Estado: Tranquila y sin rollos :v]
+        </span>
+      </div>
+
+      <!-- Exact Letter Text -->
+      <div class="space-y-4 text-gray-100">
+        <p class="text-pink-300 font-bold text-base sm:text-lg">
           A ver Gaminick:
         </p>
+
         <p>
-          Sin cursilerías raras ni discursos largos de telenovela: me caes de la puta madre, me haces reír un chingo con tus pendejadas de la grasa y con tus chistes.
+          Te escribo esto en buen plan, sin drama ni exageraciones, solo para dejar las cosas claras de mi lado :v
         </p>
+
         <p>
-          Hablando en serio, me gustas bastante :v y como vives en <span class="text-yellow-400 font-bold">Perú 🇵🇪</span> y todo el tema, se me ocurrió hacer esta página Myspace retro en vez de decirlo de forma aburrida por chat.
+          Siempre te apoyé, incluso cuando me contabas de la chica que te gustaba y después de que todo terminara. Cuando pasó lo de Elkin acepté mi error sin poner excusas, porque sé reconocer cuando me equivoco. Por eso mismo me pareció súper tonto que te molestaras tanto y te pusieras a decir estupideces sobre ser un "hombre de valor" y cosas raras solo porque te conté de unos exes virtuales que no duraron ni un día.
         </p>
-        <p class="italic text-pink-400 border-l-2 border-pink-500 pl-3 my-2">
-          "Así que nada papu, aquí está el álbum con los momos y los GIFs que me gustan y así xd."
+
+        <p>
+          La verdad, no hacía falta tanto show por algo tan X. No te guardo rencor ni nada por el estilo, pero tampoco voy a validar reacciones exageradas cuando yo siempre estuve ahí de buena onda.
         </p>
-      </div>
 
-      <!-- PHOTO ALBUM / MEME GALLERY -->
-      <div class="mb-6">
-        <h3 class="text-sm font-bold text-pink-400 mb-3 border-b border-pink-800 pb-1 flex items-center gap-2">
-          <i class="fa-solid fa-images"></i> ÁLBUM DE MEMES & RECUERDOS SHITPOST
-        </h3>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3">
-          
-          <!-- Photo 1: Seal -->
-          <div class="bg-purple-950/60 p-2 border border-pink-600 rounded text-center">
-            <img src="seal.jpg" alt="Foca meme" class="w-full h-36 object-cover rounded border border-pink-800" onerror="this.src='https://placehold.co/300x200/100010/ff0077?text=Seal'">
-            <p class="text-[11px] text-pink-300 font-bold mt-1">eu</p>
-          </div>
-
-          <!-- Photo 2: EU -->
-          <div class="bg-purple-950/60 p-2 border border-pink-600 rounded text-center">
-            <img src="eu.jpg" alt="Meme eu" class="w-full h-36 object-cover rounded border border-pink-800" onerror="this.src='https://placehold.co/300x200/100010/ff0077?text=eu'">
-            <p class="text-[11px] text-pink-300 font-bold mt-1">que</p>
-          </div>
-
-          <!-- Photo 3: Movie Scene - 10 Things I Hate About You -->
-          <div class="bg-purple-950/60 p-2 border border-pink-600 rounded text-center">
-            <img src="10things.gif" alt="10 Things I hate about you" class="w-full h-36 object-cover rounded border border-pink-800" onerror="this.src='https://placehold.co/300x200/100010/ff0077?text=10+Things'">
-            <p class="text-[11px] text-pink-300 font-bold mt-1">pe causa</p>
-          </div>
-
-          <!-- Photo 4: Anne with an E -->
-          <div class="bg-purple-950/60 p-2 border border-pink-600 rounded text-center">
-            <img src="Anne.gif" alt="Anne with an E scene" class="w-full h-36 object-cover rounded border border-pink-800" onerror="this.src='https://placehold.co/300x200/100010/ff0077?text=Anne'">
-            <p class="text-[11px] text-pink-300 font-bold mt-1">No</p>
-          </div>
-
-          <!-- Photo 5: Rollercoaster Laughing GIF -->
-          <div class="bg-purple-950/60 p-2 border border-pink-600 rounded text-center">
-            <img src="allthe.gif" alt="Rollercoaster scene" class="w-full h-36 object-cover rounded border border-pink-800" onerror="this.src='https://placehold.co/300x200/100010/ff0077?text=All+the+boys'">
-            <p class="text-[11px] text-pink-300 font-bold mt-1">Miau</p>
-          </div>
-
-          <!-- Photo 6: Gatetes Duo -->
-          <div class="bg-purple-950/60 p-2 border border-pink-600 rounded text-center">
-            <img src="gatetes.jpg" alt="Gatetes meme" class="w-full h-36 object-cover rounded border border-pink-800" onerror="this.src='https://placehold.co/300x200/100010/ff0077?text=Gatetes'">
-            <p class="text-[11px] text-pink-300 font-bold mt-1">Us</p>
-          </div>
-
+        <div class="bg-purple-950/50 border-l-4 border-pink-500 p-4 rounded-r text-pink-200 italic">
+          Ahí queda el dato, causa. Ojalá te vaya bien con la chica que te gusta y que todo fluya tranqui. Yo sigo en lo mío, sin rollos :v 🖤
         </div>
       </div>
 
-      <!-- INTERACTIVE RESPONSE SECTION FOR GAMINICK -->
-      <div id="response-box" class="bg-gradient-to-r from-purple-950 via-pink-950 to-black p-4 border-2 border-yellow-400 rounded text-center space-y-3">
-        <h4 class="text-sm md:text-base font-bold text-yellow-300">
-          ¿Aceptas ser mi Papu oficial? :v
-        </h4>
-
-        <div class="flex flex-wrap justify-center gap-3 pt-2">
-          <button onclick="acceptLove('¡JAJAJA OBVIO QUE SÍ! 😎:v')" class="btn-retro px-5 py-2.5 font-bold text-yellow-300 text-xs md:text-sm hover:scale-110">
-            Sí :v
-          </button>
-          <button onclick="acceptLove('¡SÍ PAPU, SE LOGRÓ! 👑')" class="btn-papu px-5 py-2.5 font-bold text-cyan-200 text-xs md:text-sm hover:scale-110">
-            No (En la friensone :,,vv)
-          </button>
-        </div>
+      <!-- Subtle Retro Footer inside the card -->
+      <div class="pt-4 border-t border-pink-950 flex items-center justify-between text-xs text-purple-400/80 vt-font text-base">
+        <span>— Fin del comunicado :v</span>
+        <span>🖤 ✨ 🖤</span>
       </div>
 
-      <!-- Celebration Message (Hidden initially) -->
-      <div id="celebration-box" class="hidden bg-green-950 border-2 border-green-400 p-6 rounded text-center space-y-3 animate-bounce">
-        <h3 class="text-2xl font-bold text-yellow-300 vt-font">
-          🎉 ¡¡¡MOMENTO PAPU CONFIRMADO!!! 🎉
-        </h3>
-        <p class="text-green-200 font-bold text-base" id="celebration-text">
-          ¡Sabía que dirías que sí! :v 🖤
-        </p>
-        <p class="text-xs text-pink-300">
-          Gaminick oficialmente el papu supremo 🇵🇪🔥
-        </p>
-      </div>
+    </article>
+  </main>
 
-    </div>
-  </div>
-
-
-  <!-- ========================================== -->
-  <!-- JAVASCRIPT LOGIC & INTERACTIONS            -->
-  <!-- ========================================== -->
   <script>
-    let isPlaying = false;
-    let audioContext = null;
+    const bgAudio = document.getElementById('bg-audio');
+    const audioIcon = document.getElementById('audio-icon');
+    const audioLabel = document.getElementById('audio-label');
+    let isAudioPlaying = false;
 
-    // Load Local Audio File into HTML5 Audio Player
-    function loadLocalAudio(event) {
-      const file = event.target.files[0];
-      if (file) {
-        const audioUrl = URL.createObjectURL(file);
-        const audioElement = document.getElementById('bg-audio');
-        const fileNotice = document.getElementById('file-name-notice');
-        const trackTitle = document.getElementById('track-display-title');
-
-        audioElement.src = audioUrl;
-        fileNotice.innerText = `Cargado: ${file.name}`;
-        trackTitle.innerHTML = `♫ Sonando: "${file.name}" ♫`;
-
-        // Automatically start playing once loaded
-        audioElement.play().then(() => {
-          isPlaying = true;
-          updatePlayerUI();
-        }).catch(err => {
-          console.log('Autoplay prevented or audio load issue:', err);
-        });
-      }
-    }
-
-    // Toggle HTML5 Music Player
-    function playMusicToggle() {
-      const audioElement = document.getElementById('bg-audio');
-
-      if (!audioElement.src) {
-        // Prompt user to pick audio if none is loaded yet
-        document.getElementById('audio-file-input').click();
-        return;
-      }
-
-      if (isPlaying) {
-        audioElement.pause();
-        isPlaying = false;
+    // Update minimal audio pill UI
+    function updateAudioPill() {
+      if (isAudioPlaying) {
+        audioIcon.className = 'fa-solid fa-volume-high text-pink-400 animate-pulse';
+        audioLabel.textContent = 'SONANDO ♫';
       } else {
-        audioElement.play();
-        isPlaying = true;
-        playRetroBeep();
-        // Burst music note particles
-        for (let i = 0; i < 8; i++) createParticle('♫');
+        audioIcon.className = 'fa-solid fa-volume-xmark text-gray-400';
+        audioLabel.textContent = 'PAUSADO';
       }
-
-      updatePlayerUI();
     }
 
-    function updatePlayerUI() {
-      const btnText = document.getElementById('music-btn-text');
-      const mainBtn = document.getElementById('main-play-btn');
+    // Attempt autoplay on page load, with fallback on first user interaction
+    function initAudio() {
+      bgAudio.play().then(() => {
+        isAudioPlaying = true;
+        updateAudioPill();
+      }).catch(() => {
+        // Browser blocked autoplay; unlock on first click anywhere on the document
+        isAudioPlaying = false;
+        updateAudioPill();
 
-      if (isPlaying) {
-        if (btnText) btnText.innerText = "Pausar ⏸";
-        if (mainBtn) mainBtn.innerText = "⏸ PAUSE";
+        const unlockOnFirstClick = () => {
+          bgAudio.play().then(() => {
+            isAudioPlaying = true;
+            updateAudioPill();
+          }).catch(() => {});
+          document.removeEventListener('click', unlockOnFirstClick);
+          document.removeEventListener('touchstart', unlockOnFirstClick);
+        };
+
+        document.addEventListener('click', unlockOnFirstClick);
+        document.addEventListener('touchstart', unlockOnFirstClick);
+      });
+    }
+
+    // Toggle play/pause when clicking the minimal corner pill
+    function toggleAudio(event) {
+      if (event) event.stopPropagation();
+      if (bgAudio.paused) {
+        bgAudio.play().then(() => {
+          isAudioPlaying = true;
+          updateAudioPill();
+        }).catch(() => {});
       } else {
-        if (btnText) btnText.innerText = "Rolita :v";
-        if (mainBtn) mainBtn.innerText = "▶ PLAY";
+        bgAudio.pause();
+        isAudioPlaying = false;
+        updateAudioPill();
       }
     }
 
-    // Trigger floating heart/meme particles
-    function createParticle(type) {
-      const container = document.getElementById('particle-container');
-      const particle = document.createElement('div');
-      particle.className = 'floating-item text-xl font-bold';
+    // Spawn subtle floating goth/emo particles
+    function spawnParticle() {
+      const layer = document.getElementById('particles-layer');
+      const particle = document.createElement('span');
+      const symbols = ['🖤', ':v', '✨', '🖤', '🎶'];
       
-      const items = ['❤️', '🖤', ':v', '👑', '🇵🇪', '✨', '🖤', '🔥'];
-      particle.innerText = type || items[Math.floor(Math.random() * items.length)];
+      particle.className = 'floating-particle text-sm sm:text-base text-pink-400/70 select-none';
+      particle.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+      particle.style.left = (Math.random() * 92 + 4) + 'vw';
+      particle.style.bottom = '-20px';
+      particle.style.animationDuration = (Math.random() * 3 + 5) + 's';
 
-      particle.style.left = Math.random() * 90 + 5 + 'vw';
-      particle.style.bottom = '10px';
-      particle.style.animationDuration = (Math.random() * 2 + 3) + 's';
-
-      container.appendChild(particle);
+      layer.appendChild(particle);
 
       setTimeout(() => {
         particle.remove();
-      }, 4500);
+      }, 8000);
     }
 
-    // Continuously spawn background particles
-    setInterval(() => {
-      createParticle();
-    }, 1200);
-
-    // Confession Modal logic
-    function triggerConfessionModal() {
-      const modal = document.getElementById('confession-modal');
-      modal.classList.remove('hidden');
-      playRetroBeep();
-
-      // Spawn extra hearts on open
-      for (let i = 0; i < 15; i++) {
-        setTimeout(() => createParticle('❤️'), i * 150);
-      }
-    }
-
-    function closeConfessionModal() {
-      const modal = document.getElementById('confession-modal');
-      modal.classList.add('hidden');
-    }
-
-    // Simulated retro sound effects using Web Audio API
-    function playRetroBeep() {
-      try {
-        if (!audioContext) {
-          audioContext = new (window.AudioContext || window.webkitAudioContext)();
-        }
-        const osc = audioContext.createOscillator();
-        const gain = audioContext.createGain();
-        osc.type = 'sine';
-        osc.frequency.setValueAtTime(587.33, audioContext.currentTime); // D5
-        osc.frequency.exponentialRampToValueAtTime(880, audioContext.currentTime + 0.15); // A5
-        gain.gain.setValueAtTime(0.1, audioContext.currentTime);
-        gain.gain.exponentialRampToValueAtTime(0.01, audioContext.currentTime + 0.15);
-        osc.connect(gain);
-        gain.connect(audioContext.destination);
-        osc.start();
-        osc.stop(audioContext.currentTime + 0.15);
-      } catch (e) {
-        console.log('Audio not supported or blocked');
-      }
-    }
-
-    function playRetroSound() {
-      playRetroBeep();
-    }
-
-    // Accept Love Response
-    function acceptLove(msg) {
-      const responseBox = document.getElementById('response-box');
-      const celebrationBox = document.getElementById('celebration-box');
-      const celebrationText = document.getElementById('celebration-text');
-
-      responseBox.classList.add('hidden');
-      celebrationBox.classList.remove('hidden');
-      celebrationText.innerText = msg;
-
-      // Massive explosion of particles
-      for (let i = 0; i < 50; i++) {
-        setTimeout(() => {
-          createParticle(i % 2 === 0 ? '❤️' : ':v');
-        }, i * 60);
-      }
-
-      playRetroBeep();
-    }
+    window.addEventListener('load', () => {
+      initAudio();
+      // Start gentle particle loop
+      setInterval(spawnParticle, 1600);
+    });
   </script>
 </body>
 </html>
+```
