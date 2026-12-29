@@ -1,263 +1,195 @@
-```html
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>xX_Carta_Para_Gaminick_Xx</title>
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <!-- Font Awesome Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <!-- Google Fonts for Retro 2000s Goth/Emo Aesthetic -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para ti</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
   <style>
-    /* Deep black & dark purple polka-dot retro background */
+    :root {
+      --bg: #121216;
+      --card: #18181f;
+      --text: #e6e4ea;
+      --muted: #9f9aa8;
+      --accent: #c9b38c;
+      --border: rgba(255, 255, 255, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
     body {
-      background-color: #09010b;
-      background-image: 
-        radial-gradient(#2d0030 15%, transparent 16%),
-        radial-gradient(#16001a 15%, transparent 16%);
-      background-size: 24px 24px;
-      background-position: 0 0, 12px 12px;
-      color: #ebdceb;
-      font-family: 'Courier Prime', monospace, sans-serif;
-      cursor: crosshair;
-      overflow-x: hidden;
+      min-height: 100vh;
+      background: radial-gradient(circle at top, #1d1b26 0%, var(--bg) 65%);
+      color: var(--text);
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 32px 18px;
+      line-height: 1.8;
     }
 
-    .retro-font {
-      font-family: 'Press Start 2P', cursive;
-    }
-
-    .vt-font {
-      font-family: 'VT323', monospace;
-    }
-
-    /* Neon Pink & Purple Glows */
-    .glow-title {
-      text-shadow: 0 0 6px #ff0066, 0 0 14px #ff0066, 0 0 24px #9900ff;
-    }
-
-    .letter-card {
-      background: linear-gradient(180deg, rgba(20, 4, 26, 0.95) 0%, rgba(10, 2, 14, 0.98) 100%);
-      border: 2px solid #b30059;
-      box-shadow: 
-        0 0 25px rgba(255, 0, 102, 0.35),
-        0 0 50px rgba(136, 0, 255, 0.2),
-        inset 0 0 15px rgba(255, 0, 102, 0.15);
-    }
-
-    .card-top-bar {
-      background: linear-gradient(90deg, #3b0028 0%, #220033 50%, #3b0028 100%);
-      border-bottom: 2px solid #ff0066;
-    }
-
-    /* Minimal Retro Audio Pill */
     .audio-pill {
-      background: linear-gradient(180deg, #4d0033 0%, #1f0014 100%);
-      border: 1px outset #ff3399;
-      box-shadow: 0 0 8px rgba(255, 0, 102, 0.4);
-      transition: all 0.15s ease;
+      position: fixed;
+      top: 18px;
+      right: 18px;
+      z-index: 20;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: rgba(24, 24, 31, 0.85);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 12px;
+      cursor: pointer;
+      backdrop-filter: blur(8px);
+      transition: color 0.2s ease, border-color 0.2s ease;
     }
 
     .audio-pill:hover {
-      background: linear-gradient(180deg, #7a0052 0%, #330022 100%);
-      border-style: inset;
+      color: var(--text);
+      border-color: rgba(201, 179, 140, 0.45);
     }
 
-    /* Floating subtle particles */
-    @keyframes floatUp {
-      0% {
-        transform: translateY(0) scale(0.85) rotate(0deg);
-        opacity: 0.85;
+    .letter-wrap {
+      width: 100%;
+      max-width: 640px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 44px 36px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+      opacity: 0;
+      transform: translateY(12px);
+      animation: fadeIn 0.9s ease forwards;
+    }
+
+    @keyframes fadeIn {
+      to {
+        opacity: 1;
+        transform: translateY(0);
       }
-      100% {
-        transform: translateY(-85vh) scale(1.2) rotate(360deg);
-        opacity: 0;
+    }
+
+    .greeting {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.35rem;
+      color: var(--accent);
+      margin-bottom: 24px;
+    }
+
+    p {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.05rem;
+      margin-bottom: 20px;
+      color: var(--text);
+    }
+
+    .signoff {
+      margin-top: 32px;
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    .signoff strong {
+      display: block;
+      margin-top: 6px;
+      color: var(--text);
+      font-weight: 500;
+      font-family: 'Inter', sans-serif;
+    }
+
+    @media (max-width: 520px) {
+      .letter-wrap {
+        padding: 32px 22px;
       }
-    }
 
-    .floating-particle {
-      position: fixed;
-      pointer-events: none;
-      animation: floatUp 6s linear forwards;
-      z-index: 10;
-    }
-
-    /* Custom Retro Scrollbar */
-    ::-webkit-scrollbar {
-      width: 8px;
-    }
-    ::-webkit-scrollbar-track {
-      background: #09010b;
-    }
-    ::-webkit-scrollbar-thumb {
-      background: #7a0047;
-      border: 1px solid #ff0077;
+      p {
+        font-size: 1rem;
+      }
     }
   </style>
 </head>
-<body class="min-h-screen flex flex-col items-center justify-center p-4 sm:p-6 md:p-10 relative">
+<body>
+  <!-- PON AQUÍ TU CANCIÓN MANUALMENTE (por ejemplo: paput/cancion.mp3 o paput/musica.m4a) -->
+  <audio id="bg-audio" src="paput/musica.m4a" autoplay loop preload="auto" playsinline></audio>
 
-  <!-- Native HTML5 Audio hardcoded to paput/musica.m4a -->
-  <audio id="bg-audio" src="paput/musica.m4a" autoplay loop preload="auto"></audio>
+  <button class="audio-pill" id="audio-toggle" type="button" aria-label="Pausar o reproducir música">
+    <span id="audio-label">Música: cargando</span>
+  </button>
 
-  <!-- Container for subtle floating goth/grasoso particles -->
-  <div id="particles-layer" class="fixed inset-0 pointer-events-none overflow-hidden z-0"></div>
+  <main class="letter-wrap">
+    <div class="greeting">Gaminick,</div>
 
-  <!-- Centered Digital Letter Card -->
-  <main class="w-full max-w-2xl letter-card rounded-lg overflow-hidden relative z-20 my-auto">
-    
-    <!-- Retro Window Header Bar with Minimal Play/Pause Pill -->
-    <div class="card-top-bar px-4 py-3 flex flex-wrap items-center justify-between gap-2">
-      <div class="flex items-center gap-2">
-        <span class="w-2.5 h-2.5 rounded-full bg-pink-500 inline-block animate-pulse"></span>
-        <span class="vt-font text-lg sm:text-xl text-pink-300 tracking-wider">
-          xX_Nota_Sin_Drama.txt_Xx
-        </span>
-      </div>
+    <p>
+      Sé que hablamos hace poco y que, por más que intente decirte las cosas de forma directa o a medias, siento que haces lo posible por no rechazarme. No te escribo para presionarte ni para incomodarte, solo te pido que seas honesto conmigo.
+    </p>
 
-      <!-- Minimal Retro Play/Pause Pill -->
-      <button 
-        id="audio-toggle-btn" 
-        onclick="toggleAudio()" 
-        class="audio-pill px-3 py-1 rounded-full text-xs font-bold text-pink-200 flex items-center gap-1.5 cursor-pointer"
-        title="Pausar o reproducir música">
-        <i id="audio-icon" class="fa-solid fa-volume-high text-pink-400"></i>
-        <span id="audio-label" class="vt-font text-sm tracking-wide">SONANDO ♫</span>
-      </button>
+    <p>
+      Me equivoqué al irme sin decir nada por haberme dejado llevar por Elkin, y entiendo que lo que teníamos no va a volver a la normalidad de un día para otro. Aun así, no te voy a mentir: me gustaría que volviéramos a ser como éramos antes, y voy a estar esperando tu respuesta.
+    </p>
+
+    <p>
+      Pase lo que pase, ten por seguro que siempre vas a ser la persona que más voy a apreciar.
+    </p>
+
+    <div class="signoff">
+      Con cariño,
+      <strong>Yuri</strong>
     </div>
-
-    <!-- Letter Content Body -->
-    <article class="p-6 sm:p-8 md:p-10 space-y-5 text-sm sm:text-base leading-relaxed text-gray-200">
-      
-      <!-- Decorative Retro Header -->
-      <div class="border-b border-pink-900/80 pb-4 mb-2 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
-        <h1 class="retro-font text-xs sm:text-sm text-pink-400 glow-title tracking-wide">
-          PARA: GAMINICK
-        </h1>
-        <span class="vt-font text-base text-purple-400">
-          [Estado: Tranquila y sin rollos :v]
-        </span>
-      </div>
-
-      <!-- Exact Letter Text -->
-      <div class="space-y-4 text-gray-100">
-        <p class="text-pink-300 font-bold text-base sm:text-lg">
-          A ver Gaminick:
-        </p>
-
-        <p>
-          Te escribo esto en buen plan, sin drama ni exageraciones, solo para dejar las cosas claras de mi lado :v
-        </p>
-
-        <p>
-          Siempre te apoyé, incluso cuando me contabas de la chica que te gustaba y después de que todo terminara. Cuando pasó lo de Elkin acepté mi error sin poner excusas, porque sé reconocer cuando me equivoco. Por eso mismo me pareció súper tonto que te molestaras tanto y te pusieras a decir estupideces sobre ser un "hombre de valor" y cosas raras solo porque te conté de unos exes virtuales que no duraron ni un día.
-        </p>
-
-        <p>
-          La verdad, no hacía falta tanto show por algo tan X. No te guardo rencor ni nada por el estilo, pero tampoco voy a validar reacciones exageradas cuando yo siempre estuve ahí de buena onda.
-        </p>
-
-        <div class="bg-purple-950/50 border-l-4 border-pink-500 p-4 rounded-r text-pink-200 italic">
-          Ahí queda el dato, causa. Ojalá te vaya bien con la chica que te gusta y que todo fluya tranqui. Yo sigo en lo mío, sin rollos :v 🖤
-        </div>
-      </div>
-
-      <!-- Subtle Retro Footer inside the card -->
-      <div class="pt-4 border-t border-pink-950 flex items-center justify-between text-xs text-purple-400/80 vt-font text-base">
-        <span>— Fin del comunicado :v</span>
-        <span>🖤 ✨ 🖤</span>
-      </div>
-
-    </article>
   </main>
 
   <script>
-    const bgAudio = document.getElementById('bg-audio');
-    const audioIcon = document.getElementById('audio-icon');
-    const audioLabel = document.getElementById('audio-label');
-    let isAudioPlaying = false;
+    const audio = document.getElementById('bg-audio');
+    const toggleBtn = document.getElementById('audio-toggle');
+    const label = document.getElementById('audio-label');
 
-    // Update minimal audio pill UI
-    function updateAudioPill() {
-      if (isAudioPlaying) {
-        audioIcon.className = 'fa-solid fa-volume-high text-pink-400 animate-pulse';
-        audioLabel.textContent = 'SONANDO ♫';
-      } else {
-        audioIcon.className = 'fa-solid fa-volume-xmark text-gray-400';
-        audioLabel.textContent = 'PAUSADO';
+    function updateLabel() {
+      label.textContent = audio.paused ? 'Reproducir música' : 'Pausar música';
+    }
+
+    async function tryPlay() {
+      try {
+        await audio.play();
+        updateLabel();
+      } catch (_) {
+        label.textContent = 'Toca para escuchar';
       }
     }
 
-    // Attempt autoplay on page load, with fallback on first user interaction
-    function initAudio() {
-      bgAudio.play().then(() => {
-        isAudioPlaying = true;
-        updateAudioPill();
-      }).catch(() => {
-        // Browser blocked autoplay; unlock on first click anywhere on the document
-        isAudioPlaying = false;
-        updateAudioPill();
+    document.addEventListener('DOMContentLoaded', tryPlay);
+    window.addEventListener('load', tryPlay);
 
-        const unlockOnFirstClick = () => {
-          bgAudio.play().then(() => {
-            isAudioPlaying = true;
-            updateAudioPill();
-          }).catch(() => {});
-          document.removeEventListener('click', unlockOnFirstClick);
-          document.removeEventListener('touchstart', unlockOnFirstClick);
-        };
-
-        document.addEventListener('click', unlockOnFirstClick);
-        document.addEventListener('touchstart', unlockOnFirstClick);
-      });
-    }
-
-    // Toggle play/pause when clicking the minimal corner pill
-    function toggleAudio(event) {
-      if (event) event.stopPropagation();
-      if (bgAudio.paused) {
-        bgAudio.play().then(() => {
-          isAudioPlaying = true;
-          updateAudioPill();
-        }).catch(() => {});
-      } else {
-        bgAudio.pause();
-        isAudioPlaying = false;
-        updateAudioPill();
+    const unlockOnInteraction = () => {
+      if (audio.paused) {
+        tryPlay();
       }
-    }
+    };
 
-    // Spawn subtle floating goth/emo particles
-    function spawnParticle() {
-      const layer = document.getElementById('particles-layer');
-      const particle = document.createElement('span');
-      const symbols = ['🖤', ':v', '✨', '🖤', '🎶'];
-      
-      particle.className = 'floating-particle text-sm sm:text-base text-pink-400/70 select-none';
-      particle.textContent = symbols[Math.floor(Math.random() * symbols.length)];
-      particle.style.left = (Math.random() * 92 + 4) + 'vw';
-      particle.style.bottom = '-20px';
-      particle.style.animationDuration = (Math.random() * 3 + 5) + 's';
-
-      layer.appendChild(particle);
-
-      setTimeout(() => {
-        particle.remove();
-      }, 8000);
-    }
-
-    window.addEventListener('load', () => {
-      initAudio();
-      // Start gentle particle loop
-      setInterval(spawnParticle, 1600);
+    ['pointerdown', 'touchstart', 'keydown'].forEach((evt) => {
+      document.addEventListener(evt, unlockOnInteraction, { once: true, passive: true });
     });
+
+    toggleBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      if (audio.paused) {
+        tryPlay();
+      } else {
+        audio.pause();
+        updateLabel();
+      }
+    });
+
+    audio.addEventListener('play', updateLabel);
+    audio.addEventListener('pause', updateLabel);
   </script>
 </body>
 </html>
-```
